@@ -10,3 +10,6 @@ Desktop.ini
 
 # Logs
 *.log
+
+# Scratch / ignore this folder
+another-things/
